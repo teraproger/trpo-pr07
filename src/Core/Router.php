@@ -34,7 +34,7 @@ final class Router
         array_shift($lines);
 
         foreach ($lines as $line) {
-            $parts = str_getcsv($line, ';');
+            $parts = str_getcsv($line, ';', '"', '');
             if (count($parts) < 4) {
                 continue;
             }
