@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+    background: #f5f7ff;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 24px;
+    background: #ffffff;
+    border-bottom: 1px solid #dbe1f5;
+}
+
+.logo {
+    height: 40px;
+}
+
+.store-name {
+    font-weight: bold;
+    margin-right: auto;
+}
+
+nav a {
+    margin-left: 16px;
+    color: #315efb;
+    text-decoration: none;
+}
+
+.main {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 24px;
+}
+
+.tagline {
+    color: #4b5563;
+}
+
+.benefits li {
+    margin-bottom: 6px;
+}
+
+.cards {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    width: 240px;
+}
+
+.card h2 {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.price {
+    font-weight: bold;
+    color: #315efb;
+}
+
+.empty {
+    color: #6b7280;
+}
+
+.footer {
+    text-align: center;
+    padding: 16px;
+    color: #6b7280;
+}
